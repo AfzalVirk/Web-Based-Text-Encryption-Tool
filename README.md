@@ -91,24 +91,9 @@ One-way hashing for password or integrity protection.
 
 ---
 
-## 🧩 Folder Structure
-```
-├── app.py                # Main Flask backend
-├── README.md             # Project documentation
-├── templates/            # (Optional) Frontend HTML if separated
-└── static/               # (Optional) CSS / JS files
-```
-
----
-
-## 📸 Screenshots
-*(Add screenshots of your tool here if available)*
-
----
-
 ## 🔗 Links
-- **GitHub Repository:** [Paste your repo link here]
-- **Demo Video:** [Paste your demo video link here]
+- **GitHub Repository:** https://github.com/AfzalVirk/Web-Based-Text-Encryption-Tool
+- **Demo Video:** https://drive.google.com/file/d/1zyxIm3ev2zYRCNK9MRkCeZTejGwOKeWL/view?usp=drive_link
 
 ---
 
